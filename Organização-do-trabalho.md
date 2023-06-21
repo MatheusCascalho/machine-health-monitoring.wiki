@@ -13,6 +13,7 @@ Implementação:
     2. Leitura de dados e publicação de mensagens no tópico MQTT devem ser feitos em tarefas distintas
     3. executar `send_identifier()` a cada início de execução e a cada intervalo de tempo configurável.
     4. Frequência de amostragem de dados e frequência de identificação são distintas!
+    5. Rodar em linux e Windows
 
   - Funcionalidades:
     - read_memory()
