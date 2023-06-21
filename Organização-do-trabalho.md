@@ -23,3 +23,9 @@ Implementação:
 
 
 * DataProcessor - Cristóvão
+
+
+
+Arquitetura:
+
+![image](https://github.com/MatheusCascalho/machine-health-monitoring/assets/45607604/95ed1fac-cc4b-4787-86ab-9a24eea56f32)
